@@ -1,15 +1,10 @@
 {
-  "version": "5.0.0",
-  "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.0.0/ECR-Tool-Pro-v5.0.0.zip",
-  "mandatory": false,
-  "changelog": [
-    "Splash screen on startup (ePOS check, update check)",
-    "Smart config deep merge (new envs auto-add, kekal user data)",
-    "Added UAT OGL environment (H2H & ePOS)",
-    "Malaysia National QR style (DUITNOWQRC & TTPDUITNOW)",
-    "Fixed race condition - UNMATCHED TRANSACTION on rapid send",
-    "Fixed Qt timer threading warnings",
-    "ePOS: Removed DUITNOWDQR, INI to JSON migration",
-    "Transaction Settings layout reorder"
-  ]
+    "version": "5.0.1",
+    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro/releases/download/v5.0.1/ecr-tool-pro-v5.0.1.zip",
+    "changelog": [
+        "New: ETP monogram logo on splash screen",
+        "New: App icon for taskbar & title bar",
+        "Updated: startup.py, app.py"
+    ],
+    "mandatory": false
 }
