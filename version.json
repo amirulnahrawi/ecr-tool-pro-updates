@@ -1,6 +1,6 @@
 {
     "version": "5.0.1",
-    "download_url": "https://raw.githubusercontent.com/amirulnahrawi/ecr-tool-pro-updates/main/ecr-tool-pro-v5.0.1.zip",
+    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.0.1/ecr-tool-pro-v5.0.1.zip",
     "changelog": [
         "New: ETP monogram logo on splash screen",
         "New: App icon for taskbar & title bar",
