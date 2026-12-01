@@ -1,10 +1,10 @@
 {
-    "version": "5.0.1",
-    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.0.1/ecr-tool-pro-v5.0.1.zip",
+    "version": "5.1.0",
+    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.1.0/ecr-tool-pro-v5.1.0.zip",
     "changelog": [
-        "New: ETP monogram logo on splash screen",
-        "New: App icon for taskbar & title bar",
-        "Updated: startup.py, app.py"
+        "New: Sale auto-query on PN (SPAYGLOBAL)",
+        "Removed SPAYGLOBAL from Duitnow combo",
+        "Added SPAYGLOBAL to ePOS Query combo"
     ],
     "mandatory": false
 }
