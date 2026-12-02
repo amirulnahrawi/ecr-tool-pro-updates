@@ -1,10 +1,10 @@
 {
-    "version": "5.1.0",
-    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.1.0/ecr-tool-pro-v5.1.0.zip",
+    "version": "5.2.0",
+    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.2.0/ecr-tool-pro-v5.2.0.zip",
     "changelog": [
-        "New: Sale auto-query on PN (SPAYGLOBAL)",
-        "Removed SPAYGLOBAL from Duitnow combo",
-        "Added SPAYGLOBAL to ePOS Query combo"
+        "New: Update prompt inside splash (Update Now / Skip)",
+        "Fix: Settings auto-write .conf to C:\\ePOS\\",
+        "Removed double update check"
     ],
     "mandatory": false
 }
