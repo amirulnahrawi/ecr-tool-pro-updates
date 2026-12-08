@@ -1,9 +1,8 @@
 {
-    "version": "5.2.1",
-    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.2.1/ecr-tool-pro-v5.2.1.zip",
+    "version": "5.2.2",
+    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.2.2/ecr-tool-pro-v5.2.2.zip",
     "changelog": [
-        "Fix: ETU Sale sends account number",
-        "Fix: Variable denom uses amount input"
+        "Fix: Update dialog dark theme visibility"
     ],
     "mandatory": false
 }
