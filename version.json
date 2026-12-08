@@ -1,10 +1,9 @@
 {
-    "version": "5.2.0",
-    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.2.0/ecr-tool-pro-v5.2.0.zip",
+    "version": "5.2.1",
+    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.2.1/ecr-tool-pro-v5.2.1.zip",
     "changelog": [
-        "New: Update prompt inside splash (Update Now / Skip)",
-        "Fix: Settings auto-write .conf to C:\\ePOS\\",
-        "Removed double update check"
+        "Fix: ETU Sale sends account number",
+        "Fix: Variable denom uses amount input"
     ],
     "mandatory": false
 }
