@@ -1,8 +1,11 @@
 {
-    "version": "5.2.2",
-    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.2.2/ecr-tool-pro-v5.2.2.zip",
+    "version": "5.3.0",
+    "download_url": "https://github.com/amirulnahrawi/ecr-tool-pro-updates/releases/download/v5.3.0/ecr-tool-pro-v5.3.0.zip",
     "changelog": [
-        "Fix: Update dialog dark theme visibility"
+        "New: ePOS Settings env combo",
+        "New: H2H Settings UAT OGL env",
+        "New: Cert auto-copy to env folder",
+        "Changed: Sandbox URLs to ndpsuat.com"
     ],
-    "mandatory": false
+    "mandatory": true
 }
